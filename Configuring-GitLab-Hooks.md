@@ -46,7 +46,7 @@ To test the configuration, simply push a commit or edit a page directly on GitLa
 If a plan is specified in the BuildMaster webhook configuration, it will execute instead of creating builds for the webhook's associated application. This plan has access to some [default variables](https://inedo.com/support/documentation/buildmaster/core-concepts/builds-and-ci#ci-plans), but GitLab also supports:
  
  - `%GitLab.Ref` - the full ref referenced by the commit
- - `%GitLab.Commits[0].Message` - the message associated with the latest commit
+ - `%GitLab.HeadCommit.Message` - the message associated with the latest commit
  - `%GitLab.UserName` - the name of the author of the latest commit
  - `%GitLab.Project.Namespace` - the group name of the repository
 
