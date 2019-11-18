@@ -35,5 +35,5 @@ Documentation for specific operations is available within BuildMaster or Otter o
 
 The following tutorials apply to BuildMaster v6.1 or later.
 
- - [Configuring GitHub Hooks in BuildMaster](configuring-github-hooks)
- - [Configuring GitLab Hooks in BuildMaster](configuring-gitlab-hooks)
+ - [Configuring GitHub Hooks in BuildMaster](https://docs.inedo.com/docs/buildmaster/builds/continuous-integration/build-triggers-and-monitors/github-hooks)
+ - [Configuring GitLab Hooks in BuildMaster](https://docs.inedo.com/docs/buildmaster/builds/continuous-integration/build-triggers-and-monitors/gitlab-hooks)
